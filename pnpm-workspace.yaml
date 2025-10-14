@@ -1,0 +1,5 @@
+packages:
+  - web
+  - project-data
+  - desktop
+  - "components/*"
